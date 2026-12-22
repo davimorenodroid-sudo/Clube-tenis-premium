@@ -1,0 +1,10 @@
+{
+  "name": "Clube Tênis Premium",
+  "short_name": "Clube Premium",
+  "description": "A experiência digital do seu clube de tênis.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3efe3",
+  "theme_color": "#123d32"
+}
